@@ -1,0 +1,11 @@
+Fazendo a execução passo a passo da sequencia de fibonacci recursiva, ver-se que forma
+uma especie de arvore de execução. A questão é que essa versão é muito mais custosa
+pois alguns como valores como fib(1) ou fib(0) são calculados mais de uma vez, alem de outros
+valores são calculados mais de uma vez. Para resolver isso poderimaos usar uma forma de
+memorizar esses valores, usando HashMap, uma estrutura de dados que veremos melhor mais a frente.
+
+private Map<Integer, Integer> memorization = new HashMap<>();
+
+Vamos usar para guardar valores ja calculados e retornar esses resultados.
+-> Chave e valor respectivamente.
+Observe que o "resultado" vai ser minha chave

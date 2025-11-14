@@ -1,0 +1,7 @@
+O problema das ilhas é um problema que consiste em contar quantas ilhas uma matriz possui.
+No caso 1 é ilha e 0 é mar.
+A forma mais facil de resolver isso é usando recursão para fazer as verificações.
+Note que será necessário que analisar posição por posição, em cada analisar a posição a sua
+direita, esquerda e nas diagonais. Essas verificações são mais fáceis se feitas por recusão.
+
+Faz-se as verificações cima, baixo, diag. direita e diag. esquerda.
