@@ -1,0 +1,8 @@
+Esse pequeno projeto tem por intuito exercitar os conhecimentos adquiridos durante o curso
+sobre memória, e suas manipulações, como tipo valor e referência, utilização de "equals" e
+"HashCode" e Garbage Collector.
+Em especifico deve-se conseguir implementar um programa que, para duas pessoas com mesmo nome
+sejam consideradas iguais e ao final mostrar quantas pessoas ficaram no conjunto final.
+
+Uma utilidade prática para isso seria para cadastro de usuários de uma rede social, para
+garantir que usuários com mesmo nome e idade não sejam duplicados no sistema.
